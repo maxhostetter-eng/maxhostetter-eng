@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Max
 
-<!--
-**maxhostetter-eng/maxhostetter-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an Information science student focused on building strong foundations in **machine learning, statistical modeling, and data-driven problem solving**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+- Statistical modeling & regression analysis  
+- Machine learning fundamentals  
+- Data cleaning and feature engineering  
+- Applied analytics in real-world domains  
+- Python-based data workflows  
+
+---
+
+## Tools & Technologies
+- Python (Pandas, NumPy, Scikit-learn)
+- Data visualization (Matplotlib)
+- Jupyter Notebooks
+- SQL (basic–intermediate)
+- Git & GitHub
