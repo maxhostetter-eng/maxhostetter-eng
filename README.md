@@ -19,3 +19,5 @@ I am an Information science student focused on building strong foundations in **
 - Jupyter Notebooks
 - SQL (basic–intermediate)
 - Git & GitHub
+- Linux
+- Docker
